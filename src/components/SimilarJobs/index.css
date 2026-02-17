@@ -1,0 +1,10 @@
+.similar-list-items {
+  display: flex;
+}
+.list-items-container {
+  background-color: #282727;
+  border-radius: 10px;
+  margin-right: 50px;
+  padding: 20px;
+  list-style-type: none;
+}

@@ -1,0 +1,69 @@
+.job-item-container {
+  display: flex;
+  color: #ffffff;
+}
+.job-list-items {
+  list-style-type: none;
+  padding: 20px;
+  background-color: #272727;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+.company-logo-img {
+  width: 120px;
+
+  margin-right: 20px;
+}
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+.title {
+  font-size: 20px;
+}
+.rating-container {
+  display: flex;
+  align-items: center;
+}
+.details-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.location-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.side-container {
+  display: flex;
+}
+.icon-rating-container {
+  display: flex;
+  align-items: center;
+}
+.star-icon {
+  margin-right: 7px;
+  color: #fbbf24;
+}
+.icon-container {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+}
+.loaction-package-coontainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.location-type-container {
+  display: flex;
+  align-items: center;
+}
+.icon {
+  margin-right: 5px;
+}
+.card-link {
+  text-decoration: none;
+}

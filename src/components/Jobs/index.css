@@ -1,0 +1,63 @@
+.job-card {
+  width: 40%;
+  height: 100%;
+}
+.job-container {
+  min-height: 100vh;
+
+  color: #f8fafc;
+  background-color: #000000;
+}
+.heading {
+  font-size: 20px;
+  font-weight: lighter;
+  margin-left: 50px;
+}
+.line {
+  width: 300px;
+  margin: 30px;
+}
+.list {
+  margin-left: 50px;
+}
+.container {
+  display: flex;
+}
+.list {
+  margin-left: 30px;
+  list-style-type: none;
+}
+.jobs-list-container {
+  padding: 20px;
+}
+.search-bar {
+  background-color: transparent;
+  padding: 5px;
+  margin: 20px;
+  width: 100%;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.search-icon-container {
+  border: 1px solid #ffffff;
+  border-radius: 5px;
+  height: 40px;
+  width: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+.search-btn {
+  background-color: #7e858e;
+  height: 40px;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  border: 1px solid #ffffff;
+}
+.jobs {
+  background-color: #000000;
+}

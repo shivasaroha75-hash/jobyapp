@@ -1,0 +1,44 @@
+.main-container {
+  background-color: #272727;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.login-container {
+  background-color: #2c364c;
+  min-height: 50%;
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #f8fafc;
+}
+.form {
+  padding: 10px;
+  margin: 10px;
+}
+.logo-img {
+  margin-bottom: 40px;
+  margin: 20px;
+}
+.input-filed {
+  width: 300px;
+  padding: 10px;
+  margin: 10px;
+  background-color: transparent;
+  border: 1px solid #b6c5ff;
+}
+.input-label {
+  margin: 10px;
+}
+.login-btn {
+  width: 300px;
+  border: none;
+  border-radius: 15px;
+  background-color: #4f46e5;
+  margin: 10px;
+  padding: 10px;
+  color: #ffffff;
+}
